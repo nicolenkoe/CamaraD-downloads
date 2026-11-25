@@ -3,6 +3,18 @@
   "releases": [
     {
       "packageName": "dev.camarad.simulator",
+      "versionCode": 27,
+      "versionName": "0.27-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.27-test.apk",
+      "bytes": 97350195,
+      "sha256": "d49767bb354f1c8c75a0795c010cb1ce81b78cae023aa19da62e6fe4ce37f561",
+      "signingCertificateSha256": "4b0bf6a486020406021b6d8f1861b098729f208d8231e1788829bd33886fc0fc",
+      "notes": "Нажмите номер версии в правом нижнем углу игрового экрана, чтобы проверить обновления.\nНа Android запускается штатная проверка и загрузка совместимой новой сборки с последующим подтверждением установки системой.\nВ компьютерной и браузерной версии показывается результат проверки и ссылка на новые выпуски.\nНомер версии доступен мышью, касанием и с клавиатуры; обновление FPS не прерывает нажатия. Суточного ограничения проверок нет."
+    },
+    {
+      "packageName": "dev.camarad.simulator",
       "versionCode": 26,
       "versionName": "0.26-test",
       "channel": "testing",
