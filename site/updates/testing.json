@@ -1,14 +1,14 @@
 {
-  "versionCode": 30,
-  "versionName": "0.30-test",
+  "versionCode": 31,
+  "versionName": "0.31-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
-  "bytes": 97325606,
-  "sha256": "962ec21c5a3a9288393dba3fb3e5b36d8b84b7d5411fd2fc433fd066b0889f85",
+  "bytes": 97333798,
+  "sha256": "05a3c11d5b204ac1fa863cf23f62c628bf18f8b73914424edd6969c90de7e092",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.30-test.apk",
-  "notes": "После подсечки на карповую или поплавочную снасть вы видите вываживание глазами рыбака.\nКнопки «Глазами» и «С берега» переключают вид. Игра запоминает выбор на устройстве.\nВерсия 0.30 устанавливается поверх CamaraD Рыбалка 0.29. Старая 0.27 может оставаться на телефоне.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.31-test.apk",
+  "notes": "По умолчанию включена «Панель + события». При автопилоте видна мини-карта, при карповой поклёвке появляется кнопка подсечки.\nМеню → Настройки → Кораблик → Управление на воде. Выберите одну из четырёх раскладок.\nСкорость показывается вверху один раз. После подсечки доступны виды «Глазами» и «С берега».",
   "available": true,
   "releaseChannel": "testing"
 }
