@@ -2,6 +2,25 @@
   "packageName": "dev.camarad.simulator",
   "releases": [
     {
+      "versionCode": 28,
+      "versionName": "0.28-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "android": {
+        "bytes": 97325606,
+        "sha256": "99b6b715231bdb992482523b1a8f21c81554d9dcb01bdbbe6ea070332f42c819",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.28-test.apk"
+      },
+      "notes": [
+        "С версии 0.28 используется новый ключ подписи. Перед установкой сохраните важные данные. Удаление 0.27 или более ранней версии сотрёт локальные сохранения.",
+        "Рябь и отражения на воде меняются с ветром.",
+        "В бункере видны отдельные зёрна. При сбросе частицы разлетаются и тонут с разной скоростью.",
+        "Обновлено оформление круглого джойстика."
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
       "versionCode": 27,
       "versionName": "0.27-test",
       "channel": "testing",
