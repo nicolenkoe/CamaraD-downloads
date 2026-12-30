@@ -1,6 +1,26 @@
 {
-  "packageName": "dev.camarad.simulator",
+  "packageName": "dev.camarad.fishing29",
   "releases": [
+    {
+      "versionCode": 29,
+      "versionName": "0.29-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97325603,
+        "sha256": "36020aa967da79380e80815be0547907523894d9d97ea0d67a1a0708828cc73e",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.29-test.apk"
+      },
+      "notes": [
+        "CamaraD Рыбалка устанавливается отдельно. Оставьте прежнюю игру, чтобы сохранить её прогресс.",
+        "Камера «Под водой» показывает прикормку и поклёвку на карповую снасть.",
+        "У рыбы при вываживании двигаются корпус, хвост и плавники.",
+        "Камера «Крупный план» показывает кораблик с кормы и воду впереди."
+      ],
+      "publishedAt": "2026-12-31"
+    },
     {
       "versionCode": 28,
       "versionName": "0.28-test",
@@ -18,7 +38,8 @@
         "В бункере видны отдельные зёрна. При сбросе частицы разлетаются и тонут с разной скоростью.",
         "Обновлено оформление круглого джойстика."
       ],
-      "publishedAt": "2026-12-31"
+      "publishedAt": "2026-12-31",
+      "packageName": "dev.camarad.simulator"
     },
     {
       "versionCode": 27,
@@ -42,7 +63,8 @@
         "file": "./downloads/CamaraD-0.27-test-PC.zip",
         "bytes": 97293097,
         "sha256": "9d8cce474e2d2159f3fae4a4af5532fe829ab824363eec7adb2fd95dec3edbb1"
-      }
+      },
+      "packageName": "dev.camarad.simulator"
     },
     {
       "versionCode": 26,
@@ -66,7 +88,8 @@
         "file": "./downloads/CamaraD-0.26-test-PC.zip",
         "bytes": 97292326,
         "sha256": "4ab915c64f4dfe1342aaee117a91e61e1434a09f803b71782f415e07781073f5"
-      }
+      },
+      "packageName": "dev.camarad.simulator"
     },
     {
       "versionCode": 25,
@@ -91,7 +114,8 @@
         "file": "./downloads/CamaraD-0.25-test-PC.zip",
         "bytes": 97292321,
         "sha256": "578e96ca65c1ed1b6f5b94fd836a52b9b2fd59ddba6f20212b7dda73e4e4bfd8"
-      }
+      },
+      "packageName": "dev.camarad.simulator"
     },
     {
       "versionCode": 24,
@@ -117,7 +141,8 @@
         "file": "./downloads/CamaraD-0.24-test-PC.zip",
         "bytes": 97291934,
         "sha256": "4220eccb32564cd8d7859ee1b1447774be938312bd464b6ef0fa7566e1d37234"
-      }
+      },
+      "packageName": "dev.camarad.simulator"
     },
     {
       "versionCode": 23,
@@ -140,7 +165,8 @@
         "file": "./downloads/CamaraD-0.23-test-PC.zip",
         "bytes": 97291734,
         "sha256": "43df79dfc7cae3fda0025a2566860380accac9ad907080636d9f7a7e34cb6207"
-      }
+      },
+      "packageName": "dev.camarad.simulator"
     },
     {
       "versionCode": 22,
@@ -157,7 +183,8 @@
         "bytes": 97337908,
         "sha256": "7e27256add5455e76e14a5eeb680737f88d5d5a47a5d884050a898b14cfd1dd7",
         "signingCertificateSha256": "4b0bf6a486020406021b6d8f1861b098729f208d8231e1788829bd33886fc0fc"
-      }
+      },
+      "packageName": "dev.camarad.simulator"
     },
     {
       "versionCode": 21,
@@ -172,7 +199,8 @@
         "bytes": 97309233,
         "sha256": "1afd223cffa20f61209cb2610572e9646b4965c6092232c32d7da451035aebfe",
         "signingCertificateSha256": "4b0bf6a486020406021b6d8f1861b098729f208d8231e1788829bd33886fc0fc"
-      }
+      },
+      "packageName": "dev.camarad.simulator"
     }
   ]
 }

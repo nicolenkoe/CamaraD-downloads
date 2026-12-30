@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 29,
+      "versionName": "0.29-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97325603,
+      "sha256": "36020aa967da79380e80815be0547907523894d9d97ea0d67a1a0708828cc73e",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.29-test.apk",
+      "notes": "CamaraD Рыбалка устанавливается отдельно. Оставьте прежнюю игру, чтобы сохранить её прогресс.\nКамера «Под водой» показывает прикормку и поклёвку на карповую снасть.\nУ рыбы при вываживании двигаются корпус, хвост и плавники.\nКамера «Крупный план» показывает кораблик с кормы и воду впереди."
+    },
+    {
       "versionCode": 28,
       "versionName": "0.28-test",
       "channel": "testing",
