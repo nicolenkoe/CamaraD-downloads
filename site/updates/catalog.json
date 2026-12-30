@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 30,
+      "versionName": "0.30-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97325606,
+      "sha256": "962ec21c5a3a9288393dba3fb3e5b36d8b84b7d5411fd2fc433fd066b0889f85",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.30-test.apk",
+      "notes": "После подсечки на карповую или поплавочную снасть вы видите вываживание глазами рыбака.\nКнопки «Глазами» и «С берега» переключают вид. Игра запоминает выбор на устройстве.\nВерсия 0.30 устанавливается поверх CamaraD Рыбалка 0.29. Старая 0.27 может оставаться на телефоне."
+    },
+    {
       "versionCode": 29,
       "versionName": "0.29-test",
       "channel": "testing",
