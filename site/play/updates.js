@@ -1,6 +1,6 @@
 (()=>{
  if(!/^https?:$/.test(location.protocol))return;
- const build='0.31-test';
+ const build='0.32-test';
  let pending=false;
  async function check(){
   if(pending||document.hidden)return;
