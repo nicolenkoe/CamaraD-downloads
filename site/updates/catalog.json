@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 34,
+      "versionName": "0.34-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97337893,
+      "sha256": "b6f6600f4649e4359c09962e3d3a085f4f7dd9647962830e4b93a0d22c02c52c",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.34-test.apk",
+      "notes": "При сбросе камера на 6,5 секунды уходит под воду. Кнопка «Вернуться» завершает показ раньше.\nВидно, как тонут грузило и насадка, как ложатся поводок и крючок.\nПрикормка постепенно исчезает со дна. На свежей точке иногда плавает мелочь, на закормленной появляется карп."
+    },
+    {
       "versionCode": 33,
       "versionName": "0.33-test",
       "channel": "testing",
