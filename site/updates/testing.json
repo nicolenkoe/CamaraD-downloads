@@ -1,14 +1,14 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32-test",
+  "versionCode": 33,
+  "versionName": "0.33-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
-  "bytes": 97333797,
-  "sha256": "66d0844eb2d470c9cf19b4f35d463157290b2831b213614aa65a796b4bd1379b",
+  "bytes": 97333798,
+  "sha256": "3c4d897cfb6e051e7d8ce17cbf150dc56e95fbf44421a986cf165dc96f9e9377",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.32-test.apk",
-  "notes": "Крупный план. При возвращении камера с 45 м плавно поднимает взгляд к рыбаку. К 20 м он виден целиком с запасом над головой.\nБерег. Камера остаётся на месте и плавно приближает кораблик по мере удаления от берега.\nРучное приближение, вываживание и остальные ракурсы сохранены.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.33-test.apk",
+  "notes": "С носа и с кормы. При повороте камеры следуют за корпусом и больше не перескакивают на рыбака.\nС коптера. При возвращении масштаб плавно растёт с 45 м и достигает двойного увеличения к 20 м при стандартном обзоре.\nЗа корабликом. Стандартный масштаб увеличен на 15%.",
   "available": true,
   "releaseChannel": "testing"
 }

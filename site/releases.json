@@ -2,6 +2,25 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 33,
+      "versionName": "0.33-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97333798,
+        "sha256": "3c4d897cfb6e051e7d8ce17cbf150dc56e95fbf44421a986cf165dc96f9e9377",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.33-test.apk"
+      },
+      "notes": [
+        "С носа и с кормы. При повороте камеры следуют за корпусом и больше не перескакивают на рыбака.",
+        "С коптера. При возвращении масштаб плавно растёт с 45 м и достигает двойного увеличения к 20 м при стандартном обзоре.",
+        "За корабликом. Стандартный масштаб увеличен на 15%."
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
       "versionCode": 32,
       "versionName": "0.32-test",
       "channel": "testing",
