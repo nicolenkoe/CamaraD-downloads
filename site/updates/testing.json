@@ -1,14 +1,14 @@
 {
-  "versionCode": 69,
-  "versionName": "0.69-test",
+  "versionCode": 70,
+  "versionName": "0.70-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing69",
-  "bytes": 97362468,
-  "sha256": "35fc1953ebad158eb90a0aa19cbb8cf0bfdf44b812b419308e7665c6fbea6f11",
+  "bytes": 97362469,
+  "sha256": "bc2c2f7917be136a1f267256e9c526324b5292ab464c23320c592e8d3ae1c131",
   "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.69-test.apk",
-  "notes": "Обзор берега плавно поднимается до приближения. Вид сверху удерживает кораблик в кадре. Под водой видны состав прикормки и разброс с учётом глубины. Новая подпись Android. Установите 0.69 отдельно рядом со старой игрой. Сохранения автоматически не переносятся.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.70-test.apk",
+  "notes": "Автопилот плавно переходит со скорости отхода на ходовую за 2,5 секунды после первых 10 метров. Работает при движении на точку и домой.",
   "available": true,
   "releaseChannel": "testing"
 }

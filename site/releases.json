@@ -2,6 +2,23 @@
   "packageName": "dev.camarad.fishing69",
   "releases": [
     {
+      "versionCode": 70,
+      "versionName": "0.70-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing69",
+      "android": {
+        "bytes": 97362469,
+        "sha256": "bc2c2f7917be136a1f267256e9c526324b5292ab464c23320c592e8d3ae1c131",
+        "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
+        "file": "./downloads/CamaraD-0.70-test.apk"
+      },
+      "notes": [
+        "Автопилот плавно переходит со скорости отхода на ходовую за 2,5 секунды после первых 10 метров. Работает при движении на точку и домой."
+      ],
+      "publishedAt": "2027-01-03"
+    },
+    {
       "versionCode": 69,
       "versionName": "0.69-test",
       "channel": "testing",
