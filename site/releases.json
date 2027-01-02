@@ -2,6 +2,25 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 36,
+      "versionName": "0.36-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97337893,
+        "sha256": "f3fc238b4125cd5aaa12e8151ac8b31de5e81577bc092c9c9afb0afb87894671",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.36-test.apk"
+      },
+      "notes": [
+        "Две подводные камеры с плавным погружением от кораблика.",
+        "На точке — камера остаётся на месте. Во время сброса можно закрепить её у прикормки.",
+        "За корабликом — подводный обзор следует за курсом. Управление доступно в обоих режимах."
+      ],
+      "publishedAt": "2027-01-02"
+    },
+    {
       "versionCode": 35,
       "versionName": "0.35-test",
       "channel": "testing",
