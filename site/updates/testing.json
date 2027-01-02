@@ -1,14 +1,14 @@
 {
-  "versionCode": 37,
-  "versionName": "0.37-test",
+  "versionCode": 38,
+  "versionName": "0.38-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
-  "bytes": 97337893,
-  "sha256": "6665810b177149801062bd341e1c9eb110b80123cc042cc1e1907cdbbb6d6617",
+  "bytes": 97341990,
+  "sha256": "45ff9c4b60e0125c2a09b154f44f2de7be161b40a37a8b00c354c8f53814f7e3",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.37-test.apk",
-  "notes": "За корабликом — камера плавно догоняет корпус в поворотах, как в крупном плане.\nС носа и с кормы — обзор с середины корпуса. Видны палуба и вода, в поворотах камера слегка запаздывает.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.38-test.apk",
+  "notes": "Сначала видно открытие бункера или работу вертушки на поверхности. Затем камера сопровождает корм под водой.\nЧем глубже место сброса, тем дольше падают корм и снасть.\nВертушка разбрасывает корм в радиусе до 5,5 м. Ближе к центру зерна лежат плотнее.",
   "available": true,
   "releaseChannel": "testing"
 }

@@ -2,6 +2,25 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 38,
+      "versionName": "0.38-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97341990,
+        "sha256": "45ff9c4b60e0125c2a09b154f44f2de7be161b40a37a8b00c354c8f53814f7e3",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.38-test.apk"
+      },
+      "notes": [
+        "Сначала видно открытие бункера или работу вертушки на поверхности. Затем камера сопровождает корм под водой.",
+        "Чем глубже место сброса, тем дольше падают корм и снасть.",
+        "Вертушка разбрасывает корм в радиусе до 5,5 м. Ближе к центру зерна лежат плотнее."
+      ],
+      "publishedAt": "2027-01-02"
+    },
+    {
       "versionCode": 37,
       "versionName": "0.37-test",
       "channel": "testing",
