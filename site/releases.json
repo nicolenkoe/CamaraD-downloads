@@ -1,6 +1,24 @@
 {
-  "packageName": "dev.camarad.fishing29",
+  "packageName": "dev.camarad.fishing69",
   "releases": [
+    {
+      "versionCode": 69,
+      "versionName": "0.69-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing69",
+      "android": {
+        "bytes": 97362468,
+        "sha256": "35fc1953ebad158eb90a0aa19cbb8cf0bfdf44b812b419308e7665c6fbea6f11",
+        "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
+        "file": "./downloads/CamaraD-0.69-test.apk"
+      },
+      "notes": [
+        "Обзор берега плавно поднимается до приближения. Вид сверху удерживает кораблик в кадре. Под водой видны состав прикормки и разброс с учётом глубины.",
+        "Новая подпись Android. Установите 0.69 отдельно рядом со старой игрой. Сохранения автоматически не переносятся."
+      ],
+      "publishedAt": "2027-01-03"
+    },
     {
       "versionCode": 66,
       "versionName": "0.66-test",

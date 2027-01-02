@@ -1,14 +1,14 @@
 {
-  "versionCode": 66,
-  "versionName": "0.66-test",
+  "versionCode": 69,
+  "versionName": "0.69-test",
   "channel": "testing",
   "minSdk": 26,
-  "packageName": "dev.camarad.fishing29",
-  "bytes": 97358374,
-  "sha256": "858e38842a3a0472935f334572ed8697a82ca6383d4ff95446e732c8899d868d",
-  "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.66-test.apk",
-  "notes": "Карповое грузило в форме капли 50 × 18 мм в бункере и под водой. Падает широкой частью вниз и ложится на дно.",
+  "packageName": "dev.camarad.fishing69",
+  "bytes": 97362468,
+  "sha256": "35fc1953ebad158eb90a0aa19cbb8cf0bfdf44b812b419308e7665c6fbea6f11",
+  "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.69-test.apk",
+  "notes": "Обзор берега плавно поднимается до приближения. Вид сверху удерживает кораблик в кадре. Под водой видны состав прикормки и разброс с учётом глубины. Новая подпись Android. Установите 0.69 отдельно рядом со старой игрой. Сохранения автоматически не переносятся.",
   "available": true,
   "releaseChannel": "testing"
 }
