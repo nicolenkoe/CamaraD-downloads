@@ -1,14 +1,14 @@
 {
-  "versionCode": 52,
-  "versionName": "0.52-test",
+  "versionCode": 53,
+  "versionName": "0.53-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
   "bytes": 97350182,
-  "sha256": "8826567b337a1b48607c98b898f0447f03b17132667a5ed061b924c3b8694669",
+  "sha256": "10945a7486f99bd6d3c8010d0fe3eab155b9939b6f92e04536c4b6f0100022f7",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.52-test.apk",
-  "notes": "Максимальная загрузка V5 — по 1,2 кг, вертушки — 0,6 кг, Mono — 3,5 кг. Последний совок досыпает остаток.\nПри вываживании рыбак стоит со стороны рыбы и обходит род-под сзади при смене стороны.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.53-test.apk",
+  "notes": "Основной вид — 360° с инерцией. В меню камеры можно выбрать спортивный или кинематографичный вариант.\nБольше брызг за кормой, пена заметнее на воде.",
   "available": true,
   "releaseChannel": "testing"
 }
