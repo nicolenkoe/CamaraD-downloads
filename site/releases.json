@@ -2,6 +2,24 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 52,
+      "versionName": "0.52-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97350182,
+        "sha256": "8826567b337a1b48607c98b898f0447f03b17132667a5ed061b924c3b8694669",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.52-test.apk"
+      },
+      "notes": [
+        "Максимальная загрузка V5 — по 1,2 кг, вертушки — 0,6 кг, Mono — 3,5 кг. Последний совок досыпает остаток.",
+        "При вываживании рыбак стоит со стороны рыбы и обходит род-под сзади при смене стороны."
+      ],
+      "publishedAt": "2027-01-02"
+    },
+    {
       "versionCode": 51,
       "versionName": "0.51-test",
       "channel": "testing",
