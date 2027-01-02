@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 56,
+      "versionName": "0.56-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97354275,
+      "sha256": "34fca9cb114ee5565fc324fe1322e715ef0bf9c7b9fbaf96e161863ce261b9bb",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.56-test.apk",
+      "notes": "V5 · Полный бункер 1,2 кг заполнен до стенок с горкой. Вертушка вмещает 600 г."
+    },
+    {
       "versionCode": 55,
       "versionName": "0.55-test",
       "channel": "testing",
