@@ -1,14 +1,14 @@
 {
-  "versionCode": 39,
-  "versionName": "0.39-test",
+  "versionCode": 40,
+  "versionName": "0.40-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
   "bytes": 97341990,
-  "sha256": "b594ca9881a02061a2d308ef81b47b86255f2fa4d9433e83a72243b819a9442b",
+  "sha256": "30aa78a54d9ea2f243cc42a6a6f843ecef51813acbe455246d05c9bd7acbef5a",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.39-test.apk",
-  "notes": "Камера «Вокруг кораблика 360°». Ведите пальцем вбок для поворота, вверх или вниз для смены высоты. Двумя пальцами меняйте масштаб.\nКамера сохраняет ракурс относительно корпуса во время движения. Короткое касание бункера по-прежнему разгружает его.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.40-test.apk",
+  "notes": "В режиме «Вокруг кораблика 360°» камера плавно догоняет кораблик на поворотах и возвращается к выбранному ракурсу.",
   "available": true,
   "releaseChannel": "testing"
 }
