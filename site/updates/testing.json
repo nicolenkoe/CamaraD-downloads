@@ -1,14 +1,14 @@
 {
-  "versionCode": 75,
-  "versionName": "0.75-test",
+  "versionCode": 76,
+  "versionName": "0.76-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing69",
-  "bytes": 97358371,
-  "sha256": "cbee5a2f7489c23e726e6f2248afe501938024903baaa5f4129652b26856a365",
+  "bytes": 97358374,
+  "sha256": "271cacceee2d142ebf97a258615e07ffd4e7cfee262fe21ed67cefd651229e1b",
   "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.75-test.apk",
-  "notes": "Камера реагирует на прибавку скорости после поворота. Расчёт движения учитывает время между кадрами. Коптер поднимается выше вдали от берега с сохранением масштаба кораблика.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.76-test.apk",
+  "notes": "С коптера, с берега и на дальних планах лучше видны расходящиеся волны, пена, брызги и рябь. Коптер плавно следует за поворотами кораблика.",
   "available": true,
   "releaseChannel": "testing"
 }

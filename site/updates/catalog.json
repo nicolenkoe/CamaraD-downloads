@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 76,
+      "versionName": "0.76-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing69",
+      "bytes": 97358374,
+      "sha256": "271cacceee2d142ebf97a258615e07ffd4e7cfee262fe21ed67cefd651229e1b",
+      "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.76-test.apk",
+      "notes": "С коптера, с берега и на дальних планах лучше видны расходящиеся волны, пена, брызги и рябь. Коптер плавно следует за поворотами кораблика.",
+      "available": true,
+      "releaseChannel": "testing"
+    },
+    {
       "versionCode": 75,
       "versionName": "0.75-test",
       "channel": "testing",
