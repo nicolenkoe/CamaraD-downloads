@@ -1,14 +1,14 @@
 {
-  "versionCode": 50,
-  "versionName": "0.50-test",
+  "versionCode": 51,
+  "versionName": "0.51-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
-  "bytes": 97350179,
-  "sha256": "81731170a5f05af0e7dd64faa729c6c636b2f717a4db9f5a3c1d4cf83cb73e3d",
+  "bytes": 97350182,
+  "sha256": "0722a3d76edb292063cfa8660d0de3f0c21a245fa2837d4648256145a0f36690",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.50-test.apk",
-  "notes": "Приглушено отражение фары на воде, особенно ночью.\nСлед за кормой расходится волнами и затихает вдоль траектории.\nКамера при разгоне отдаляется в пять раз сильнее и плавно догоняет кораблик.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.51-test.apk",
+  "notes": "При сбросе на ходу корм сыплется дорожкой по пути кораблика. Места попадания в воду совпадают с дорожкой на дне.",
   "available": true,
   "releaseChannel": "testing"
 }
