@@ -1,9 +1,10 @@
 (()=>{
  if(!/^https?:$/.test(location.protocol))return;
- const build='0.66-test';
+ const build='0.67-test';
  let pending=false;
  async function check(){
   if(pending||document.hidden)return;
+  try{if(localStorage.getItem('camarad.webUpdates')==='off')return}catch{}
   pending=true;
   try{
    const response=await fetch('./release.json?ts='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(9000)});
