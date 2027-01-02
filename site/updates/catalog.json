@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 61,
+      "versionName": "0.61-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97354277,
+      "sha256": "e95bfcb3bafe09acea54cf59fdbaaf42b3db76a69590119e5bcbfabf71058e00",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.61-test.apk",
+      "notes": "Отставание камеры при разгоне зависит от скорости выбранной модели. На малом газу смещение небольшое, на полном доступна вся дистанция."
+    },
+    {
       "versionCode": 60,
       "versionName": "0.60-test",
       "channel": "testing",
