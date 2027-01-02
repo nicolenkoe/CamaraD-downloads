@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 44,
+      "versionName": "0.44-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97346086,
+      "sha256": "1c454053d6ffd2fcf11d6d5cbf0de3d496d372d54c72c0b9140287393ad7ad1c",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.44-test.apk",
+      "notes": "Сообщение «Рыба ушла» закрывается само через 5 секунд.\nПодводная камера показывает сторону сброса. Поклёвка на другой снасти больше не отменяет показ. Пустой бункер не сообщает об успешной разгрузке.\nВыбор времени суток доступен прямо из меню."
+    },
+    {
       "versionCode": 43,
       "versionName": "0.43-test",
       "channel": "testing",
