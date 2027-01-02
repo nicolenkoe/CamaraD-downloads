@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 60,
+      "versionName": "0.60-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97354278,
+      "sha256": "a8d6ec785e751a9ff7d92b1e6cb435d7d5d5f6f03ecf42383209878e3b8eb8f1",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.60-test.apk",
+      "notes": "При стандартной настройке руля полный поворот по радиусу 4,5 м. Брызги и пена следуют за винтом по дуге во всех видах."
+    },
+    {
       "versionCode": 59,
       "versionName": "0.59-test",
       "channel": "testing",
