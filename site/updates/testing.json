@@ -1,14 +1,14 @@
 {
-  "versionCode": 73,
-  "versionName": "0.73-test",
+  "versionCode": 74,
+  "versionName": "0.74-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing69",
   "bytes": 97358373,
-  "sha256": "12799163f84be78598bdfd8a993c38ba765e0f17b2d0ca066125fa7fcfb15ac2",
+  "sha256": "59317a5afc34d22e610c54e6ca8adb2e3b998b9917dbe528214e108db998a8cb",
   "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.73-test.apk",
-  "notes": "После разгона камера начинает догонять кораблик вдвое раньше. Возвращена прежняя длительность плавного сближения. Восстановлены ракурсы «Берег» и «С коптера» из 0.66.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.74-test.apk",
+  "notes": "Правый стик. До 30° от вертикали сохраняется плавное руление, после 30° кораблик поворачивает заметно резче.",
   "available": true,
   "releaseChannel": "testing"
 }
