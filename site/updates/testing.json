@@ -1,14 +1,14 @@
 {
-  "versionCode": 57,
-  "versionName": "0.57-test",
+  "versionCode": 58,
+  "versionName": "0.58-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
-  "bytes": 97354278,
-  "sha256": "0eaf2ca14a59c4c5a75d52fa806bbb08814976b8e86c1e248127b49c51232a68",
+  "bytes": 97354275,
+  "sha256": "768b75a4c14304e465eda962b2023ef9a961c26046946f577c41c098fdf46e1c",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.57-test.apk",
-  "notes": "Основной вид — 360° · Кинематографичная. Камера за кормой, при разгоне отставание до 1,9 м и плавный возврат.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.58-test.apk",
+  "notes": "В трёх режимах 360° зум сохраняет перспективу и пропорции кораблика.",
   "available": true,
   "releaseChannel": "testing"
 }

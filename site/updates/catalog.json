@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 58,
+      "versionName": "0.58-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97354275,
+      "sha256": "768b75a4c14304e465eda962b2023ef9a961c26046946f577c41c098fdf46e1c",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.58-test.apk",
+      "notes": "В трёх режимах 360° зум сохраняет перспективу и пропорции кораблика."
+    },
+    {
       "versionCode": 57,
       "versionName": "0.57-test",
       "channel": "testing",
