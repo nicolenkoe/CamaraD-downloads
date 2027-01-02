@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 77,
+      "versionName": "0.77-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing69",
+      "bytes": 97358374,
+      "sha256": "38f206b9d5d5ee226a83abc10866e46e2b086f321d8041cb954c0c05ca384945",
+      "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.77-test.apk",
+      "notes": "Возвращены ракурс коптера и эффекты воды из 0.74. Сохранены расчёт движения при низком FPS и плавная реакция камеры на добавление газа.",
+      "available": true,
+      "releaseChannel": "testing"
+    },
+    {
       "versionCode": 76,
       "versionName": "0.76-test",
       "channel": "testing",
