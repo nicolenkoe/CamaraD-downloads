@@ -1,14 +1,14 @@
 {
-  "versionCode": 54,
-  "versionName": "0.54-test",
+  "versionCode": 55,
+  "versionName": "0.55-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
-  "bytes": 97350182,
-  "sha256": "d2cfddf1eada5b2ae76b886f51a4fa12b4d29b3fdb120c965617d705f27de2d9",
+  "bytes": 97350179,
+  "sha256": "b96088353554fda604cb0dde8a96174891569ebc408b299c30cb74a28e5219cb",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.54-test.apk",
-  "notes": "В плавании виден фактический объём прикормки. Снасть сверху видна, под прикормкой скрыта.\nНа заднем ходу кораблик приближается к камере и плавно возвращается к обычному масштабу. Исправлены все три режима 360°, крупный план, вид сверху и за корабликом.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.55-test.apk",
+  "notes": "В четыре раза больше брызг от винта на ходу.",
   "available": true,
   "releaseChannel": "testing"
 }
