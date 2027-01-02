@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 49,
+      "versionName": "0.49-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97346086,
+      "sha256": "82ae4d5d7796f21a20e87dcfaf885a31b4a5b0b856de03fa2f783fe14a5f4a53",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.49-test.apk",
+      "notes": "Совок 300 г. Speed V5 — два бункера по 1,2 л, вертушка 0,6 л. Mono — до 3,5 кг. Последняя порция ограничена оставшимся местом.\nВес корма в литре зависит от вида прикормки и рассчитан приблизительно."
+    },
+    {
       "versionCode": 48,
       "versionName": "0.48-test",
       "channel": "testing",
