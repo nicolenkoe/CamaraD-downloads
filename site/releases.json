@@ -2,6 +2,23 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 66,
+      "versionName": "0.66-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97358374,
+        "sha256": "858e38842a3a0472935f334572ed8697a82ca6383d4ff95446e732c8899d868d",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.66-test.apk"
+      },
+      "notes": [
+        "Карповое грузило в форме капли 50 × 18 мм в бункере и под водой. Падает широкой частью вниз и ложится на дно."
+      ],
+      "publishedAt": "2027-01-02"
+    },
+    {
       "versionCode": 65,
       "versionName": "0.65-test",
       "channel": "testing",

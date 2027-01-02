@@ -1,14 +1,14 @@
 {
-  "versionCode": 65,
-  "versionName": "0.65-test",
+  "versionCode": 66,
+  "versionName": "0.66-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
   "bytes": 97358374,
-  "sha256": "b429881ebdc86326bebb3db1cecc865a5071a1ace9c6f536393fc37a54e177e3",
+  "sha256": "858e38842a3a0472935f334572ed8697a82ca6383d4ff95446e732c8899d868d",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.65-test.apk",
-  "notes": "Количество прикормки над и под водой, время разгрузки и осадка зависят от массы. В подводном режиме при сбросе показан вес порции.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.66-test.apk",
+  "notes": "Карповое грузило в форме капли 50 × 18 мм в бункере и под водой. Падает широкой частью вниз и ложится на дно.",
   "available": true,
   "releaseChannel": "testing"
 }
