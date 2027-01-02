@@ -2,6 +2,25 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 43,
+      "versionName": "0.43-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97346086,
+        "sha256": "cf891ef24bc601eb7c9001c7d453d7e1e37bd696baaa936b64ce8a6f992f3791",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.43-test.apk"
+      },
+      "notes": [
+        "Снова можно загружать снасть в пустой бункер. Крупный рисунок снасти поверх прикормки.",
+        "В 360° изменено направление горизонтального поворота камеры.",
+        "Удилище гнётся в сторону рыбы. Фара подсвечивает камыш примерно с 50 метров."
+      ],
+      "publishedAt": "2027-01-02"
+    },
+    {
       "versionCode": 42,
       "versionName": "0.42-test",
       "channel": "testing",
