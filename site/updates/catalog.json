@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 45,
+      "versionName": "0.45-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97346086,
+      "sha256": "171da6eca764b02e4bd3ed0c3e220cf1c60010aff40e9f97a95ad5a16714a640",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.45-test.apk",
+      "notes": "Камера плавно отстаёт при разгоне в режимах крупного плана, за корабликом, 360° и сверху.\nПри погружении и на дне крючок остаётся примерно в 20 см от грузила."
+    },
+    {
       "versionCode": 44,
       "versionName": "0.44-test",
       "channel": "testing",
