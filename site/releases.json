@@ -2,6 +2,24 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 42,
+      "versionName": "0.42-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97341989,
+        "sha256": "812143e59f5629b9831218e6c9440354019313a9967d97cf51b4a31160ec2afe",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.42-test.apk"
+      },
+      "notes": [
+        "После подсечки и при возврате к вываживанию панель с кнопкой подмотки открывается сама.",
+        "С коптера кораблик виден до трёх раз крупнее. У берега приближение ограничено размером экрана."
+      ],
+      "publishedAt": "2027-01-02"
+    },
+    {
       "versionCode": 41,
       "versionName": "0.41-test",
       "channel": "testing",
