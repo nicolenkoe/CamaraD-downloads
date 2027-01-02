@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 71,
+      "versionName": "0.71-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing69",
+      "bytes": 97358374,
+      "sha256": "bc98b99c6553bfa5d5244b6060434a558706c2cb9d83b3d4e5ee53e9362998ac",
+      "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.71-test.apk",
+      "notes": "С 50 метров до берега взгляд плавно поднимается, если камера направлена вниз. Убраны автоматическое приближение, отъезд и смещение в сторону.",
+      "available": true,
+      "releaseChannel": "testing"
+    },
+    {
       "versionCode": 70,
       "versionName": "0.70-test",
       "channel": "testing",
