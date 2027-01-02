@@ -1,14 +1,14 @@
 {
-  "versionCode": 77,
-  "versionName": "0.77-test",
+  "versionCode": 78,
+  "versionName": "0.78-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing69",
-  "bytes": 97358374,
-  "sha256": "38f206b9d5d5ee226a83abc10866e46e2b086f321d8041cb954c0c05ca384945",
+  "bytes": 97358371,
+  "sha256": "8e176d55bc03cebd6c93852e41b5927db0c6242b2eb756a39cc097b6b25adf82",
   "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.77-test.apk",
-  "notes": "Возвращены ракурс коптера и эффекты воды из 0.74. Сохранены расчёт движения при низком FPS и плавная реакция камеры на добавление газа.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.78-test.apk",
+  "notes": "В верхней четверти хода правого джойстика сохраняется 100% газа при поворотах. Возвращены прежние ракурс коптера и эффекты воды.",
   "available": true,
   "releaseChannel": "testing"
 }

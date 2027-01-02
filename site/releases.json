@@ -2,6 +2,23 @@
   "packageName": "dev.camarad.fishing69",
   "releases": [
     {
+      "versionCode": 78,
+      "versionName": "0.78-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing69",
+      "android": {
+        "bytes": 97358371,
+        "sha256": "8e176d55bc03cebd6c93852e41b5927db0c6242b2eb756a39cc097b6b25adf82",
+        "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
+        "file": "./downloads/CamaraD-0.78-test.apk"
+      },
+      "notes": [
+        "В верхней четверти хода правого джойстика сохраняется 100% газа при поворотах. Возвращены прежние ракурс коптера и эффекты воды."
+      ],
+      "publishedAt": "2027-01-03"
+    },
+    {
       "versionCode": 77,
       "versionName": "0.77-test",
       "channel": "testing",
