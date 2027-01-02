@@ -1,14 +1,14 @@
 {
-  "versionCode": 72,
-  "versionName": "0.72-test",
+  "versionCode": 73,
+  "versionName": "0.73-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing69",
-  "bytes": 97358374,
-  "sha256": "39877a6a13b20cb45b6116a7eed2866bdec12c8beec862b93d987e96ad36a051",
+  "bytes": 97358373,
+  "sha256": "12799163f84be78598bdfd8a993c38ba765e0f17b2d0ca066125fa7fcfb15ac2",
   "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.72-test.apk",
-  "notes": "Подъём взгляда с 50 метров работает во всех обычных надводных ракурсах, в том числе при ручном наклоне вниз. «Мой вид» и подводные камеры оставлены без коррекции.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.73-test.apk",
+  "notes": "После разгона камера начинает догонять кораблик вдвое раньше. Возвращена прежняя длительность плавного сближения. Восстановлены ракурсы «Берег» и «С коптера» из 0.66.",
   "available": true,
   "releaseChannel": "testing"
 }
