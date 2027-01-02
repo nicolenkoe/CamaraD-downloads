@@ -1,14 +1,14 @@
 {
-  "versionCode": 47,
-  "versionName": "0.47-test",
+  "versionCode": 48,
+  "versionName": "0.48-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing29",
-  "bytes": 97346085,
-  "sha256": "0f3d0d102b4ff986fcf276044b30f6de5a35def76acff381818450acb348ec41",
+  "bytes": 97346086,
+  "sha256": "d29fddab880faeae449d56c10a45c0b3d5d113af24676ff5fa2515151fcc1be0",
   "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.47-test.apk",
-  "notes": "Увеличено отставание камеры при разгоне. На заднем ходу оно вдвое короче.\nГрузило длиной 5 см лежит вдоль бункера. Обновлён вид снасти на экране подготовки и под водой.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.48-test.apk",
+  "notes": "Вертушка оставляет в центре свободный круг диаметром 1,5 м. Радиус разброса до 5,5 м.\nПоводок от крепления грузила до ушка крючка — 20 см. В бункере он сложен.\nУвеличено отставание камеры в поворотах до 15°. Корпус мягче покачивается на волнах.",
   "available": true,
   "releaseChannel": "testing"
 }

@@ -2,6 +2,25 @@
   "packageName": "dev.camarad.fishing29",
   "releases": [
     {
+      "versionCode": 48,
+      "versionName": "0.48-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "android": {
+        "bytes": 97346086,
+        "sha256": "d29fddab880faeae449d56c10a45c0b3d5d113af24676ff5fa2515151fcc1be0",
+        "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+        "file": "./downloads/CamaraD-0.48-test.apk"
+      },
+      "notes": [
+        "Вертушка оставляет в центре свободный круг диаметром 1,5 м. Радиус разброса до 5,5 м.",
+        "Поводок от крепления грузила до ушка крючка — 20 см. В бункере он сложен.",
+        "Увеличено отставание камеры в поворотах до 15°. Корпус мягче покачивается на волнах."
+      ],
+      "publishedAt": "2027-01-02"
+    },
+    {
       "versionCode": 47,
       "versionName": "0.47-test",
       "channel": "testing",
