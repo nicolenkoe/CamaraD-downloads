@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 59,
+      "versionName": "0.59-test",
+      "channel": "testing",
+      "minSdk": 26,
+      "packageName": "dev.camarad.fishing29",
+      "bytes": 97354278,
+      "sha256": "32a27ff8a8e5083be7dc0635fc74947ddfa49095e14a9a5390f773729b210cb2",
+      "signingCertificateSha256": "cf7322732d02003453d97c6be25f098c012f623bdfce1b1dfbca71e850338694",
+      "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.59-test.apk",
+      "notes": "Сохранены пропорции при зуме в видах за корабликом, сверху, с коптера и с берега."
+    },
+    {
       "versionCode": 58,
       "versionName": "0.58-test",
       "channel": "testing",
