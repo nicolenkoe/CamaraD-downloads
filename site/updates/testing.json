@@ -1,14 +1,14 @@
 {
-  "versionCode": 78,
-  "versionName": "0.78-test",
+  "versionCode": 79,
+  "versionName": "0.79-test",
   "channel": "testing",
   "minSdk": 26,
   "packageName": "dev.camarad.fishing69",
-  "bytes": 97358371,
-  "sha256": "8e176d55bc03cebd6c93852e41b5927db0c6242b2eb756a39cc097b6b25adf82",
+  "bytes": 97358374,
+  "sha256": "6668b2cc27cc90b441ba6b3f29b11aee55ad06dae00352cbb3365724a838d218",
   "signingCertificateSha256": "e7772ede0c44aa4aeef94e17c3dec6fe157df5948d34697585883aa9def67e3a",
-  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.78-test.apk",
-  "notes": "В верхней четверти хода правого джойстика сохраняется 100% газа при поворотах. Возвращены прежние ракурс коптера и эффекты воды.",
+  "apkUrl": "https://raw.githubusercontent.com/nicolenkoe/CamaraD-downloads/main/site/downloads/CamaraD-0.79-test.apk",
+  "notes": "Нажмите на фото кораблика или кнопку «Выбрать», чтобы перейти к выбору сектора. Верхняя четверть правого стика удерживает полный газ.",
   "available": true,
   "releaseChannel": "testing"
 }
